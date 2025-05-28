@@ -26,6 +26,7 @@ Meta.ConfigVersion=1
 Meta.ReleaseNotes=
 Meta.BreakingReleaseNotes=
 Meta.ImportableExtensions=[]
+Meta.AppIsMultiIPAware=True
 App.DisplayName=Rust
 App.RootDir=./rust/
 App.BaseDirectory=./rust/258550/
